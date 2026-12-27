@@ -1,0 +1,8 @@
+{
+  "name": "Open City 3D – Ultimate Adventure Game 🎮",
+  "description": "Full HD 3D open-world coastal city driving and exploration game with dynamic sunset lighting, traffic, police chases, stunt jumps, and an interactive open map.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
